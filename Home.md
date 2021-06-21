@@ -1,5 +1,5 @@
 # Welcome to the first-steps wiki!
 
 ## Preparar o ambiente
-* [Frontend](environment-frontend)
-* [Backend](environment-backend)
+* [Frontend](Preparar-o-ambiente-frontend)
+* [Backend](Preparar-o-ambiente-backend)
